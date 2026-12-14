@@ -1,0 +1,6 @@
+{
+  "name": "Feature Scaling & KNN Lab",
+  "description": "Interactive exploration of how StandardScaler transforms k-nearest neighbours on delivery data, with exact scikit-learn parity and Colab notebook export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
